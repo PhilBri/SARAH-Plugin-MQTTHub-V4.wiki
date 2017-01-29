@@ -1,4 +1,4 @@
-<img src="../tree/master/www/images/mqtthub.png" width="50px" height="50px" img style="border:0px" />
+<img src="../www/images/mqtthub.png" width="50px" height="50px" img style="border:0px" />
 # MQTT "Hub" for [S.A.R.A.H.](http://encausse.net/s-a-r-a-h)
 
 >This application is an add-on for the framework [S.A.R.A.H.](http://encausse.net/s-a-r-a-h), an Home Automation project built 
