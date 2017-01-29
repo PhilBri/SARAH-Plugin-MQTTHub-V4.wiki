@@ -10,11 +10,11 @@ on top of:
 
 ### Table des matières <div id="mqdebut"/>
 
-* [**Description**](#mqdesc)
-* [**Paramétrage**](#mqparam)
-* [**Utilisation**](#mqutil)
-    * [Commandes internes](#mqsarah)
-    * [Sockets](#mqsocket)
-* [**Divers**](#mqdivers)
+* [**Description**](Description)
+* [**Paramétrage**](Paramétrage)
+* [**Utilisation**](Utilisation)
+    * [Commandes internes](Commandes internes)
+    * [Sockets](Sockets)
+* [**Divers**](divers)
 
 
