@@ -1,6 +1,6 @@
 ![logo image](https://github.com/PhilBri/SARAH-Plugin-MQTTHub-V4/blob/master/www/images/mqtthub.png)
 
-![logo2](../blob/master/www/images/mqtthub.png?raw=true)
+![logo2](blob/master/www/images/mqtthub.png?raw=true)
 
 # MQTT "Hub" for [S.A.R.A.H.](http://encausse.net/s-a-r-a-h)
 
