@@ -1,4 +1,7 @@
-![logo image](../raw/master/mqtthub.png)
+![logo image](https://github.com/PhilBri/SARAH-Plugin-MQTTHub-V4/blob/master/www/images/mqtthub.png)
+
+![logo2](../tree/master/www/images/mqtthub.png?raw=true)
+
 # MQTT "Hub" for [S.A.R.A.H.](http://encausse.net/s-a-r-a-h)
 
 >This application is an add-on for the framework [S.A.R.A.H.](http://encausse.net/s-a-r-a-h), an Home Automation project built 
