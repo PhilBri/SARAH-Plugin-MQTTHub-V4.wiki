@@ -35,7 +35,7 @@ Utilisez les appels à [socket.io](http://socket.io/) suivants dans le code de v
 * 4 - Réception d'un **message**:
 
         socket.on ('mqtt-message', function (retMessage) {
-            info ('Message reçu = %s \n depuis le topic : %s', retMessage.payload, retMessage.topic);
+            info ('Message reçu = %s depuis le topic : %s', retMessage.payload, retMessage.topic);
         })
 
   * `retMessage`: Message reçu au format `JSON`.  
