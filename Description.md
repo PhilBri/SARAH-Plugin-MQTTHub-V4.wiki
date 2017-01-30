@@ -1,5 +1,3 @@
-## Description <a name="mqdesc"><a/>
-
 #### Ce module a pour objet :
 
 - D'être le **"HUB"** (concentrateur/répartiteur) de toutes les requêtes [MQTT](http://mqtt.org) entrantes ou sortantes, envoyées par les tous les plugins utilisant ce protocole.
