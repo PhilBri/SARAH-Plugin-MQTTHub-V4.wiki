@@ -1,4 +1,3 @@
-## Paramétrage
 
 Pour utiliser **MQTTHub** vous devez pouvoir vous connecter à un serveur ou à un service de serveur [MQTT](http://mqtt.org) communément appellé **Broker**.
 
