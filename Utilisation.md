@@ -1,5 +1,3 @@
-## Utilisation <a name="mqutil"></a>
-
 Lors de la création de vos plugins ou de la modification de plugins existants, vous pouvez utiliser les solutions suivantes qui vous éviterons de
 programmer l'accés à un **broker**.
 
