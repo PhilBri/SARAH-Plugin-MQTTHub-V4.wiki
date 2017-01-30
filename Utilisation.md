@@ -7,7 +7,7 @@ D'autre part - ce qui était mon cas -, si plusieurs de vos modules utilisent [M
 
 Vous pouvez utiliser soit:
 
-* Les commandes internes
+* Les [commandes internes](Commandes internes)
 
 
 ###### [_retour_](Home)
