@@ -1,9 +1,10 @@
 ### Commandes intégrées SARAH()
 
-Ces commandes vous permettent uniquement de **Publier** un message [MQTT](http://mqtt.org) via votre **Broker**.
+Ces commandes vous permettent **uniquement de Publier** un message [MQTT](http://mqtt.org) via votre **Broker**, car elles se contentent d'appeler le module **MQTTHub** depuis votre plugin...
 
-Ce qui est généralement suffisant pour de nombreux objets connectés, qui se contentent d'envoyer des informations à intervalles réguliers
-sans attendre de retour particulier (cas des capteurs météo...).
+Toutefois, c'est généralement suffisant pour de nombreux objets connectés, qui se contentent d'envoyer des informations à intervalles réguliers sans attendre de retour particulier (cas des capteurs météo...).
+
+Par ailleurs, ces commandes sont plus simples à intégrer à un plugin existant...
 
 * Commandes:
 
@@ -20,4 +21,4 @@ sans attendre de retour particulier (cas des capteurs météo...).
 > **NOTA:**  
 > Consulter la documentation de [SARAH]() pour plus de précision sur ces commandes...
 
-###### [_retour_](#mqdebut)
+###### [_retour_](Home)
