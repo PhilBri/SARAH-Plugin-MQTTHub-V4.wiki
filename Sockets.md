@@ -1,5 +1,3 @@
-## Commandes via `socket()`
-
 **MQTTHub** expose une **socket** directement utilisable dans le code de votre plugin et, contrairement aux commandes intégrées de [SARAH](), vous pourrez **Publier et recevoir** des messages [MQTT](http://mqtt.org)...
 
 ---
