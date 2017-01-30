@@ -5,3 +5,9 @@ programmer l'accés à un **broker**.
 
 D'autre part - ce qui était mon cas -, si plusieurs de vos modules utilisent [MQTT](http://mqtt.org), il n'y aura pas de conflits ni de redondance...
 
+Vous pouvez utiliser soit:
+
+* Les commandes internes
+
+
+###### [_retour_](Home)
