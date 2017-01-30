@@ -21,4 +21,4 @@ Par ailleurs, ces commandes sont plus simples à intégrer à un plugin existant
 > **NOTA:**  
 > Consulter la documentation de [SARAH]() pour plus de précision sur ces commandes...
 
-###### [_retour_](Home)
+###### [_retour_](Utilisation)
