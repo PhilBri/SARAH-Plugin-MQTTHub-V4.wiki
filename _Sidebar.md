@@ -1,8 +1,4 @@
-### Table des matières
-
-### [[Homepage|Home]]
-
----
+### [[Homepage | Home]]
 
 * **[[Description | Description]]**
 * **[[Paramétrage | Paramétrage]]**
