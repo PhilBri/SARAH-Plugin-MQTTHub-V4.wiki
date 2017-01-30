@@ -1,6 +1,6 @@
 ![logo](blob/master/www/images/mqtthub.png?raw=true)
 
-# MQTT "Hub" for [S.A.R.A.H.](http://encausse.net/s-a-r-a-h)
+# MQTT "Hub" for [S.A.R.A.H.](http://encausse.net/s-a-r-a-h) modules
 
 >This application is an add-on for the framework [S.A.R.A.H.](http://encausse.net/s-a-r-a-h), an Home Automation project built 
 on top of:
