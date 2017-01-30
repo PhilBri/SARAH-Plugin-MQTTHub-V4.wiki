@@ -39,9 +39,8 @@ Utilisez les appels à [socket.io](http://socket.io/) suivants dans le code de v
         })
 
   * `retMessage`: Message reçu au format `JSON`.  
-
-
-        retMessage = {topic: 'topic', payload: 'message'}
+  
+          retMessage = {topic: 'topic', payload: 'message'}
  
 
 * 5 - Désabonnement du **topic**:
