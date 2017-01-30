@@ -38,10 +38,11 @@ Utilisez les appels à [socket.io](http://socket.io/) suivants dans le code de v
             info ('Message reçu = %s \n depuis le topic : %s', retMessage.payload, retMessage.topic);
         })
 
-  * `retMessage`: Message reçu au format `JSON`.
+  * `retMessage`: Message reçu au format `JSON`.  
+
 
         retMessage = {topic: 'topic', payload: 'message'}
-  
+ 
 
 * 5 - Désabonnement du **topic**:
 
@@ -53,4 +54,4 @@ Utilisez les appels à [socket.io](http://socket.io/) suivants dans le code de v
 > **NOTA**  
 > Le topic sera aussi à paramétrer dans la configuration de votre **Broker**...
 
-###### [_retour_](Utilisation)
+###### [[_retour_ | Utilisation]]
