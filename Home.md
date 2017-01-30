@@ -9,7 +9,7 @@ on top of:
 
 ***
 
-### Table des matières <div id="mqdebut"/>
+### Table des matières
 
 * [**Description**](Description)
 * [**Paramétrage**](Paramétrage)
