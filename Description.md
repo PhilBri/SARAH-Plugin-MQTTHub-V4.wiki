@@ -8,7 +8,7 @@
 #### Comment ?
 * En fournissant une "passerelle" entre le module [mqtt.js](https://github.com/mqttjs/MQTT.js) et l'objet `io` utilisé dans les plugins de [S.A.R.A.H.](http://encausse.net/s-a-r-a-h) et accessible:
 
-  1. Depuis la **socket** exposée par **MQTTHub**.
-  2. Depuis une des deux commandes intégrées de [SARAH]() suivantes: `SARAH.run()` ou `SARAH.call()`.
+1. Depuis la **socket** exposée par **MQTTHub**.
+2. Depuis une des deux commandes intégrées de [SARAH]() suivantes: `SARAH.run()` ou `SARAH.call()`.
 
 ###### [_retour_](Home)
