@@ -1,5 +1,13 @@
-- Version: **4.2** pour [SARAH]() V4 **Uniquement**
+### Version
+ 
+* v**4.2** pour [SARAH]() V4 **Uniquement**
 
-- Licence: Free
+## Licence
 
-###### [_retour_](#mqdebut)
+* Totalement **libre**.
+
+### Auteur
+
+* [Phil Bri](https://plus.google.com/+PhilBri)
+
+###### [[retour|Home]]
