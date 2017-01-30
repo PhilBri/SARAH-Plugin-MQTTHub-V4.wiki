@@ -7,6 +7,6 @@ Vous pouvez utiliser soit:
 
 * Les [commandes internes](Commandes internes) de **SARAH**
 
-* Les [Sockets](Sockets) incluses nativement dans la v4 de **SARAH**.
+* Les [Sockets](Sockets) grâce à la librairie [socket.io](http://socket.io) incluse dans la v4 de **SARAH**.
 
 ###### [[retour | Home]]
