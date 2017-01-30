@@ -1,7 +1,7 @@
 **MQTTHub** expose une **socket** directement utilisable dans le code de votre plugin et, contrairement aux commandes intégrées de [SARAH](), vous pourrez **Publier et recevoir** des messages [MQTT](http://mqtt.org)...
 
 > **Important**  
-> * [SARAH]() V4 inclus cette librairie qui est disponible dans le code via la fonction: `exports.socket = function (io, socket { }`.
+> [SARAH]() V4 inclus cette librairie qui est disponible dans le code via la fonction: `exports.socket = function (io, socket { }`.
 
 Utilisez les appels à [socket.io](http://socket.io/) suivants dans le code de votre plugin (**NodeJS** ou **JQuery** si portlet) en respectant la chronologie ci-aprés:
 
