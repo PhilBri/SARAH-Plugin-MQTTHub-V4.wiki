@@ -1,4 +1,4 @@
-### [[Homepage | MQTTHub Homepage]]
+### [[Homepage | Home]]
 
 * **[[Description | Description]]**
 * **[[Paramétrage | Paramétrage]]**
