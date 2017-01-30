@@ -1,4 +1,8 @@
-### [Table des matières](Home)
+### Table des matières
+
+* [Homepage](Home)
+
+---
 
 * [**Description**](Description)
 * [**Paramétrage**](Paramétrage)
