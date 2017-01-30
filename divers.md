@@ -6,7 +6,7 @@
 
 * Totalement **libre**.
 
-### Auteur
+## Auteur
 
 * [Phil Bri](https://plus.google.com/+PhilBri)
 
